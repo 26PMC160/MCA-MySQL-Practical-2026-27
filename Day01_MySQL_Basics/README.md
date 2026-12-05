@@ -4,5 +4,3 @@
 <img width="1920" height="1080" alt="constraint testing" src="https://github.com/user-attachments/assets/2e060975-dd6f-4daa-91a4-5b0668772750" />
 <img width="1920" height="1080" alt="library" src="https://github.com/user-attachments/assets/fb89dcde-a41d-49da-927b-7a14165ad577" />
 <img width="1920" height="1080" alt="database creation" src="https://github.com/user-attachments/assets/a34faee5-75f3-40ab-8a23-1655586dc398" />
-# Feedback
-Good Session, Very Understandable
