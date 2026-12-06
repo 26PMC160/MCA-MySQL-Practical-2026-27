@@ -6,5 +6,3 @@
 <img width="1920" height="1080" alt="library" src="https://github.com/user-attachments/assets/fb89dcde-a41d-49da-927b-7a14165ad577" />
 <img width="1920" height="1080" alt="database creation" src="https://github.com/user-attachments/assets/a34faee5-75f3-40ab-8a23-1655586dc398" />
 
-# Feedback
-(Day 01: Database and table creation with constraints)
